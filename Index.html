@@ -6,7 +6,7 @@
     <title>Form></form></title>
 </head>
 <body>
-    <form action="results.html" method="GET">
+    <form action="results.html" method="GET" enctype="multipart/form-data">
         <div>
             <label for="name">Name</label>
             <input type="text" name="name" id="name" required>
@@ -61,6 +61,10 @@
                 <label for="bio">Bio</label>
                 <textarea id="bio" name="bio">My name is Faith</textarea>
             </div>
+            <input type="hidden" name="hidden" value="hi">
+        </div>
+        <label for="file">File</label>
+        <input id="file" type="file" name="file">
             <label>
                 Password
             </label>
